@@ -1,0 +1,306 @@
+[
+ [
+  "hello friend",
+  "greeting"
+ ],
+ [
+  "hey, good day",
+  "greeting"
+ ],
+ [
+  "hi, anybody around?",
+  "greeting"
+ ],
+ [
+  "farewell",
+  "goodbye"
+ ],
+ [
+  "ok i'm leaving now, bye bye",
+  "goodbye"
+ ],
+ [
+  "talk later",
+  "goodbye"
+ ],
+ [
+  "thx so much",
+  "thanks"
+ ],
+ [
+  "that helped, thank you!",
+  "thanks"
+ ],
+ [
+  "much appreciated",
+  "thanks"
+ ],
+ [
+  "where's my package right now",
+  "order_status"
+ ],
+ [
+  "has my parcel left the warehouse",
+  "order_status"
+ ],
+ [
+  "i'd like to track a delivery",
+  "order_status"
+ ],
+ [
+  "please cancel my recent order",
+  "cancel_order"
+ ],
+ [
+  "i no longer want what i ordered, cancel",
+  "cancel_order"
+ ],
+ [
+  "how can i call off my purchase",
+  "cancel_order"
+ ],
+ [
+  "how do returns work",
+  "return_policy"
+ ],
+ [
+  "can i get a refund on something i bought",
+  "return_policy"
+ ],
+ [
+  "what's the process to send an item back",
+  "return_policy"
+ ],
+ [
+  "how many days for delivery",
+  "shipping_info"
+ ],
+ [
+  "do you ship overseas",
+  "shipping_info"
+ ],
+ [
+  "what does express shipping cost",
+  "shipping_info"
+ ],
+ [
+  "can i use paypal",
+  "payment_methods"
+ ],
+ [
+  "which credit cards are accepted",
+  "payment_methods"
+ ],
+ [
+  "do you take apple pay",
+  "payment_methods"
+ ],
+ [
+  "i got charged two times",
+  "payment_issue"
+ ],
+ [
+  "my card got declined at checkout",
+  "payment_issue"
+ ],
+ [
+  "payment error but money left my account",
+  "payment_issue"
+ ],
+ [
+  "do you still have this in stock",
+  "product_availability"
+ ],
+ [
+  "is it sold out",
+  "product_availability"
+ ],
+ [
+  "when will this be available again",
+  "product_availability"
+ ],
+ [
+  "what time do you open tomorrow",
+  "store_hours"
+ ],
+ [
+  "are you open on saturdays",
+  "store_hours"
+ ],
+ [
+  "until when are you open tonight",
+  "store_hours"
+ ],
+ [
+  "i need to speak to someone",
+  "contact_human"
+ ],
+ [
+  "can i get a phone number for support",
+  "contact_human"
+ ],
+ [
+  "connect me with a live person",
+  "contact_human"
+ ],
+ [
+  "i can't remember my password",
+  "account_help"
+ ],
+ [
+  "how do i change my account email",
+  "account_help"
+ ],
+ [
+  "i'm locked out of my account",
+  "account_help"
+ ],
+ [
+  "got any coupon codes",
+  "discounts"
+ ],
+ [
+  "is there a sale right now",
+  "discounts"
+ ],
+ [
+  "do you give student discounts",
+  "discounts"
+ ],
+ [
+  "what's the capital of france",
+  "OUT_OF_SCOPE"
+ ],
+ [
+  "tell me a joke about penguins",
+  "OUT_OF_SCOPE"
+ ],
+ [
+  "asdf qwerty zxcv",
+  "OUT_OF_SCOPE"
+ ],
+ [
+  "who won the cricket match",
+  "OUT_OF_SCOPE"
+ ],
+ [
+  "my parcel arrived smashed",
+  "damaged_item"
+ ],
+ [
+  "you sent me the wrong product",
+  "damaged_item"
+ ],
+ [
+  "the gadget i received is faulty",
+  "damaged_item"
+ ],
+ [
+  "i typed my street wrong at checkout",
+  "change_address"
+ ],
+ [
+  "ship it to my new apartment instead",
+  "change_address"
+ ],
+ [
+  "need to edit the address for my order",
+  "change_address"
+ ],
+ [
+  "where can i get the bill for my order",
+  "invoice"
+ ],
+ [
+  "email me a copy of the receipt",
+  "invoice"
+ ],
+ [
+  "i need an invoice with my company name",
+  "invoice"
+ ],
+ [
+  "does the laptop have a warranty",
+  "warranty"
+ ],
+ [
+  "how do i claim a guarantee",
+  "warranty"
+ ],
+ [
+  "how many months is the product covered",
+  "warranty"
+ ],
+ [
+  "hello, good to see you",
+  "greeting"
+ ],
+ [
+  "alright, i'm leaving, bye",
+  "goodbye"
+ ],
+ [
+  "thanks a bunch",
+  "thanks"
+ ],
+ [
+  "where is the thing i bought",
+  "order_status"
+ ],
+ [
+  "order isn't here yet and it's overdue",
+  "order_status"
+ ],
+ [
+  "i'd like to cancel what i just bought",
+  "cancel_order"
+ ],
+ [
+  "can i swap this for another size",
+  "return_policy"
+ ],
+ [
+  "how much does it cost to deliver",
+  "shipping_info"
+ ],
+ [
+  "can i pay in installments",
+  "payment_methods"
+ ],
+ [
+  "my card was charged but nothing confirmed",
+  "payment_issue"
+ ],
+ [
+  "is the medium back in stock",
+  "product_availability"
+ ],
+ [
+  "what are your weekend hours",
+  "store_hours"
+ ],
+ [
+  "i need a phone number to call",
+  "contact_human"
+ ],
+ [
+  "i can't get into my account",
+  "account_help"
+ ],
+ [
+  "any voucher i can use",
+  "discounts"
+ ],
+ [
+  "what's the weather like today",
+  "OUT_OF_SCOPE"
+ ],
+ [
+  "recommend a good movie",
+  "OUT_OF_SCOPE"
+ ],
+ [
+  "lorem ipsum dolor sit",
+  "OUT_OF_SCOPE"
+ ]
+]
